@@ -1,0 +1,18 @@
+body {
+  padding-top: 70px;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+.hero span {
+  color: #00d9ff;
+}
+
+.card img {
+  height: 180px;
+  object-fit: cover;
+}
